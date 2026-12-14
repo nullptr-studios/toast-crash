@@ -1,12 +1,8 @@
 name = "Toast Crash"
 author = "nullptr Studios"
-
-id = "com.toast.crash"
-
+id = "com.nullptr.toast.crash"
 namespace = "crash"
-
-version = [2, 0, 0]
-
+version = [2, 0, 1]
 dependencies = []
 
 [Metadata]

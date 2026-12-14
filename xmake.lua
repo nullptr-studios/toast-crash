@@ -46,7 +46,7 @@ target("crash", function()
 			if not os.isdir(reporter) then
 				os.raise("crash_reporter was not built: %s", reporter)
 			end
-			local destinations = { path.join(target:installdir(), "bin") }
+			local destinations = { path.join(target:installdir(), "build") }
 			local project_bin = config.get("toast_bin")
 			if project_bin and #project_bin > 0 then
 				table.insert(destinations, path.join(project_bin, "crash_reporter"))
